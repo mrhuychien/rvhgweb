@@ -4,7 +4,10 @@ seoTitle: 'Giỏ quà Tết doanh nghiệp: từ danh sách đến bàn giao'
 description: 'Cách đặt giỏ quà Tết doanh nghiệp: chốt cấu hình, ngân sách, mẫu in và danh sách giao; những điều cần xác nhận để hạn chế sai sót.'
 publishDate: 2026-12-04
 author: 'Rồng Vàng Hoàng Gia'
-cover: '/images/legacy/long-phung-sum-vay-300x300.jpg'
+cover: '/images/legacy/hero-home.jpg'
+coverAlt: Hộp bánh và bộ trà trên nền đỏ trong tư liệu thương hiệu Rồng Vàng Hoàng Gia
+coverFit: contain
+coverCaption: Hình ảnh giới thiệu thương hiệu; mẫu hộp và quy cách thực tế cần xác nhận trước khi đặt quà.
 tags: ['giỏ quà tết', 'quà tết doanh nghiệp', 'đặt số lượng lớn', 'in ấn', 'OCOP 5 sao']
 oldUrl: 'https://www.rongvanghoanggia.com/gio-qua-tet-doanh-nghiep/'
 faq:

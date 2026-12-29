@@ -4,6 +4,7 @@ import type { MarkdownHeading } from 'astro';
 import { getCollection } from 'astro:content';
 import BaseLayout from './BaseLayout.astro';
 import LegacyImg from '../components/LegacyImg.astro';
+import HeroMedia from '../components/HeroMedia.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { articleSchema, faqSchema, howToSchema } from '../data/jsonld';
 import { postPath, isPublished } from '../lib/posts';
@@ -89,9 +90,7 @@ const absUrl = SITE.url + url;
     </header>
 
     {cover && (
-      <div class:list={['rvhg-post__cover', { 'rvhg-post__cover--contain': post.data.coverFit === 'contain' }]}>
-        <LegacyImg src={cover} alt={coverAlt ?? title} width={2400} height={1350} sizes="100vw" loading="eager" fetchpriority="high" />
-      </div>
+      <HeroMedia src={cover} alt={coverAlt ?? title} tall={post.data.coverFit === 'contain'} />
     )}
     {cover && (coverCaption || coverCredit) && (
       <p class="rvhg-container rvhg-container--narrow" style="font-size:0.85rem;line-height:1.6;margin-block:1rem;color:var(--color-ink-muted,#62584f)">
@@ -142,7 +141,7 @@ const absUrl = SITE.url + url;
               <li>
                 <a href={`/danh-muc-san-pham/${p.data.category}/`}>
                   <span class="rvhg-post__cta-media">
-                    <LegacyImg src={p.data.images[0]} alt={p.data.title} width={600} height={600} sizes="(max-width: 600px) 33vw, 180px" loading="lazy" />
+                    <LegacyImg capNative src={p.data.images[0]} alt={p.data.title} width={600} height={600} sizes="(max-width: 600px) 33vw, 180px" loading="lazy" />
                   </span>
                   <span class="rvhg-post__cta-name">{p.data.title}</span>
                 </a>
@@ -179,7 +178,7 @@ const absUrl = SITE.url + url;
                 <a href={postPath(r)}>
                   {r.data.cover && (
                     <span class="rvhg-post__related-media">
-                      <LegacyImg src={r.data.cover} alt={r.data.title} width={800} height={600} sizes="(max-width: 640px) 120px, 232px" loading="lazy" />
+                      <LegacyImg capNative src={r.data.cover} alt={r.data.title} width={800} height={600} sizes="(max-width: 640px) 120px, 232px" loading="lazy" />
                     </span>
                   )}
                   <span class="rvhg-post__related-title">{r.data.title}</span>
@@ -263,21 +262,6 @@ const absUrl = SITE.url + url;
     border-radius: var(--radius-sm, 2px);
     background: var(--color-paper-tint);
     color: var(--color-mute);
-  }
-  .rvhg-post__cover {
-    margin-top: 3rem;
-    width: 100%;
-  }
-  .rvhg-post__cover :global(img) {
-    width: 100%;
-    height: clamp(18rem, 50vw, 32rem);
-    object-fit: cover;
-    display: block;
-  }
-  .rvhg-post__cover--contain :global(img) {
-    object-fit: contain;
-    background: #faf8f2;
-    height: clamp(16rem, 38vw, 28rem);
   }
   .rvhg-post__body {
     padding-block: 4rem 6rem;

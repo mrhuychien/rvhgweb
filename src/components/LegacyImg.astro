@@ -30,6 +30,8 @@ interface Props {
   fetchpriority?: 'high' | 'low' | 'auto';
   sizes?: string;
   style?: string;
+  /** Prevent a raster thumbnail from being enlarged by a card layout. */
+  capNative?: boolean;
 }
 const {
   src,
@@ -41,6 +43,7 @@ const {
   fetchpriority = 'auto',
   sizes,
   style,
+  capNative = false,
 } = Astro.props;
 
 const r = responsive(src);
@@ -52,7 +55,8 @@ const h = height ?? r?.height ?? 900;
 
 // Không có `sizes` thì srcset không chọn đúng được; mặc định 100vw là an
 // toàn nhất (không bao giờ tải thiếu độ phân giải).
-const sizesAttr = r ? (sizes ?? '100vw') : sizes;
+const sizesAttr = r?.srcset ? (sizes ?? '100vw') : sizes;
+const styleAttr = capNative && r ? [style, `max-width:${r.width}px;max-height:${r.height}px;margin:auto${r.width < 640 || r.height < 480 ? ";object-fit:contain" : ""}`].filter(Boolean).join(';') : style;
 ---
 
 <img
@@ -66,5 +70,5 @@ const sizesAttr = r ? (sizes ?? '100vw') : sizes;
   decoding="async"
   fetchpriority={fetchpriority}
   class={className}
-  style={style}
+  style={styleAttr}
 />
