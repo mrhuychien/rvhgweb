@@ -28,7 +28,14 @@ for (const [slug,name,img] of cases) {
 const storySlug='cau-chuyen-san-pham-rong-vang-hoang-gia-2/';
 const story=body(storySlug);
 assert(story.includes('rel="canonical" href="https://rongvanghoanggia.com/'+storySlug+'"'));
-assert(story.includes('30 năm: gìn giữ một vị quê hương'));
+assert(story.includes('Câu chuyện bánh đậu xanh Xứ Đông: 30 năm gìn giữ vị quê hương'));
+assert(story.includes('Câu chuyện bánh đậu xanh tiến vua – 30 năm Rồng Vàng Hoàng Gia'));
+assert(story.includes('chưa đến 10 ngày'));
+assert(story.includes('Bước ngoặt ở tuổi 38'));
+assert(story.includes('Thẩm phán Tòa án Nhân dân tỉnh Hải Dương'));
+assert(story.includes('Phải có một cái tên gánh lấy trách nhiệm'));
+assert(story.includes('không phải công bố hạn sử dụng'));
+assert(!story.includes('cau-chuyen-khai-dinh-1918.jpg'));
 assert(story.includes('1997–2027'));
 assert(story.includes('mốc pháp nhân'));
 assert(story.includes('chưa xác định thời điểm chụp'));
