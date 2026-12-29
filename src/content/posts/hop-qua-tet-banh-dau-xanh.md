@@ -4,7 +4,10 @@ seoTitle: 'Hộp quà Tết bánh đậu xanh: chọn mẫu theo cách trao'
 description: Tìm hiểu hộp quà OCOP, hộp tre và các mẫu bánh đậu xanh Tết; chọn theo người nhận, lượng dùng, hình thức trao và quãng đường vận chuyển.
 publishDate: 2026-11-10
 author: 'Rồng Vàng Hoàng Gia'
-cover: '/images/legacy/long-phung-lien-hoa-300x300.jpg'
+cover: '/images/editorial/tet-family.webp'
+coverAlt: Bánh đậu xanh, bộ trà sứ hoa lam, cành đào và những hộp quà gói giấy đỏ trên bàn ngày Tết
+coverFit: contain
+coverCaption: 'Ảnh minh họa tạo bằng AI; không phải hình ảnh bao bì sản phẩm thực tế.'
 tags: ['hộp quà tết', 'quà tết bánh đậu xanh', 'giỏ quà tết', 'OCOP 5 sao']
 oldUrl: 'https://www.rongvanghoanggia.com/hop-qua-tet-banh-dau-xanh/'
 faq:

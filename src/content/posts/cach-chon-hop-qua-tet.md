@@ -4,7 +4,10 @@ seoTitle: 'Cách chọn hộp quà Tết: đẹp mắt, đúng ý người nhậ
 description: Chọn hộp quà Tết từ khẩu vị, sản phẩm bên trong, ngân sách và cách giao nhận; những chi tiết cần hỏi trước khi quyết định mẫu hộp.
 publishDate: 2026-12-11
 author: 'Rồng Vàng Hoàng Gia'
-cover: '/images/legacy/thap-vang-trung-300x300.jpg'
+cover: '/images/editorial/tet-choose.webp'
+coverAlt: Ba kiểu hộp quà đỏ, vàng và trắng với dây buộc khác nhau, bên bánh đậu xanh và tách trà
+coverFit: contain
+coverCaption: 'Ảnh minh họa tạo bằng AI; không phải hình ảnh bao bì sản phẩm thực tế.'
 tags: ['hộp quà tết', 'cách chọn quà tết', 'quà biếu', 'mẹo hay']
 oldUrl: 'https://www.rongvanghoanggia.com/cach-chon-hop-qua-tet/'
 faq:

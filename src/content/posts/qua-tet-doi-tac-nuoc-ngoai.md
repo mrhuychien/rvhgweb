@@ -4,7 +4,10 @@ seoTitle: 'Quà Tết cho đối tác nước ngoài: chọn đặc sản đúng
 description: Chọn quà Tết cho đối tác nước ngoài theo khẩu vị, chính sách nhận quà và hành trình; lưu ý nhãn, đóng gói cùng quy định nơi đến.
 publishDate: 2026-11-27
 author: 'Rồng Vàng Hoàng Gia'
-cover: '/images/legacy/tai-loc-phu-quy-300x300.jpg'
+cover: '/images/editorial/tet-overseas.webp'
+coverAlt: Hai người trao một hộp quà đỏ buộc nơ vàng bên bàn trà, hoa sen và bánh đậu xanh
+coverFit: contain
+coverCaption: 'Ảnh minh họa tạo bằng AI; không phải hình ảnh bao bì sản phẩm thực tế.'
 tags:
   - 'quà tết'
   - 'đối tác nước ngoài'
