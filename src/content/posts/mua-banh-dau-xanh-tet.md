@@ -4,7 +4,10 @@ seoTitle: 'Mua bánh đậu xanh Tết: tính số phần và chọn lúc nhận
 description: Lên danh sách quà, tính số hộp bánh đậu xanh cần mua và thống nhất ngày nhận theo hạn dùng, lịch trao cùng thời gian vận chuyển thực tế.
 publishDate: 2026-12-15
 author: 'Rồng Vàng Hoàng Gia'
-cover: '/images/legacy/chinh-vang-than-tai-300x300.jpg'
+cover: '/images/editorial/tet-buy.webp'
+coverAlt: Ba hộp quà đỏ thắt nơ vàng bên đĩa bánh đậu xanh, tách trà và cành mai
+coverFit: contain
+coverCaption: 'Ảnh minh họa tạo bằng AI; không phải hình ảnh bao bì sản phẩm thực tế.'
 tags: ['bánh đậu xanh', 'mua bánh đậu xanh tết', 'biếu tết', 'đặt hàng']
 oldUrl: 'https://www.rongvanghoanggia.com/mua-banh-dau-xanh-tet/'
 faq:

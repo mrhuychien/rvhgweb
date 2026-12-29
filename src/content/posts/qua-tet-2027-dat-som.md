@@ -13,10 +13,11 @@ faq:
   a: Không nhất thiết. Có thể hỏi phương án đặt trước, nhận sau; lịch và điều kiện cần được nơi bán xác nhận.
 - q: Đặt sớm cần kiểm tra điều gì?
   a: Cần kiểm tra cấu hình, báo giá, hạn dùng lô giao, lịch bàn giao, khả năng bảo quản và điều kiện thay đổi hoặc hủy nếu có.
-cover: /images/legacy/TCT-300x300.jpg
-coverAlt: Mẫu hộp bánh tròn màu xanh và tím trong tư liệu thương hiệu
+cover: '/images/editorial/tet-early.webp'
+coverAlt: Sổ tay còn trống, bút, hộp quà đỏ, phong bao và bộ trà đặt trên bàn để lên kế hoạch quà Tết
 coverFit: contain
-coverCaption: Mẫu hộp từ tư liệu thương hiệu để minh họa việc chọn quà; không xác nhận đây là bộ sưu tập Tết 2027 hoặc mẫu đang bán.
+coverCaption: 'Ảnh minh họa tạo bằng AI; không phải hình ảnh bao bì sản phẩm thực tế.'
+
 ---
 
 Lên kế hoạch quà Tết 2027 sớm giúp có thời gian hỏi nhu cầu, chọn mẫu, duyệt nội dung riêng và thống nhất giao nhận. Nên tính lịch ngược từ ngày trao quà, dựa trên thời gian nhà cung cấp xác nhận. Đặt trước không đồng nghĩa phải nhận thực phẩm về cất ngay.
