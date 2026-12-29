@@ -6,7 +6,7 @@ export const SITE = {
   legalName: 'Công ty Cổ phần Hoàng Giang',
   tagline: 'Đặc sản nức tiếng Hải Dương',
   shortDescription:
-    'Bánh đậu xanh và bột đậu xanh truyền thống Hải Dương — sản phẩm bánh đậu xanh duy nhất đạt OCOP 5 sao Quốc gia 2024. Sản xuất bởi Công ty Cổ phần Hoàng Giang từ 1997, chứng nhận ISO 22000:2018.',
+    'Bánh đậu xanh và bột đậu xanh truyền thống Hải Dương — sản phẩm bánh đậu xanh được công nhận OCOP 5 sao Quốc gia năm 2024. Sản xuất bởi Công ty Cổ phần Hoàng Giang từ 1997, chứng nhận ISO 22000:2018.',
   locale: 'vi_VN',
   lang: 'vi',
 } as const;
@@ -59,12 +59,8 @@ export const COMPANY = {
     account: '0341007014720',
     name: 'Vietcombank — Chi nhánh Hải Dương',
   },
-  /** Chưa có URL gian hàng chính thức → dùng trang tìm kiếm theo tên thương
-   *  hiệu; luôn dẫn tới đúng sản phẩm thay vì trang chủ sàn. */
-  ecommerce: [
-    { name: 'Shopee', url: 'https://shopee.vn/search?keyword=R%E1%BB%93ng%20V%C3%A0ng%20Ho%C3%A0ng%20Gia' },
-    { name: 'TikTok Shop', url: 'https://www.tiktok.com/search?q=R%E1%BB%93ng%20V%C3%A0ng%20Ho%C3%A0ng%20Gia' },
-  ],
+  /** Chỉ thêm URL gian hàng chính thức sau khi đã xác minh. */
+  ecommerce: [],
 } as const;
 
 /** Video giới thiệu thương hiệu (YouTube) — nguồn dùng chung cho trang chủ,
@@ -145,7 +141,7 @@ export const REASONS: { title: string; body: string }[] = [
   },
   {
     title: 'OCOP 5 sao Quốc gia',
-    body: 'Sản phẩm bánh đậu xanh duy nhất được Chính phủ công nhận đạt tiêu chuẩn OCOP 5 sao Quốc gia 2024.',
+    body: 'Sản phẩm bánh đậu xanh được công nhận OCOP 5 sao Quốc gia năm 2024.',
   },
   {
     title: 'Nhà sản xuất uy tín',

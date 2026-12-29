@@ -34,8 +34,7 @@ Sản phẩm của Rồng Vàng Hoàng Gia có sẵn tại các cửa hàng tron
 
 ## Sàn thương mại điện tử
 
-- [**Shopee** — gian hàng chính hãng Rồng Vàng Hoàng Gia](https://shopee.vn/search?keyword=R%E1%BB%93ng%20V%C3%A0ng%20Ho%C3%A0ng%20Gia)
-- [**TikTok Shop** — Rồng Vàng Hoàng Gia](https://www.tiktok.com/search?q=R%E1%BB%93ng%20V%C3%A0ng%20Ho%C3%A0ng%20Gia)
+Vui lòng liên hệ hotline công khai để xác nhận gian hàng chính thức trước khi đặt mua.
 
 ## Đại lý & phân phối sỉ
 

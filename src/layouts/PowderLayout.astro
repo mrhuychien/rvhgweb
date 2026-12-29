@@ -4,7 +4,6 @@ import LegacyImg from '../components/LegacyImg.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Motion from '../components/Motion.astro';
 import { COMPANY } from '../data/site';
-import { productSchema } from '../data/jsonld';
 import { POWDERS, POWDER_SINGLES, assetUrl, type Powder } from '../data/powders';
 
 interface Props {
@@ -18,32 +17,11 @@ const url = `/${p.slug}/`;
 const others = POWDER_SINGLES.filter((s) => s !== p.slug).map((s) => POWDERS[s]);
 
 const nut = p.nutrition;
-const schema = {
-  ...productSchema({
-    name: p.name,
-    description: p.tagline,
-    images: [assetUrl(p.image)],
-    category: 'Bột đậu xanh',
-    sku: p.sku,
-    url,
-  }),
-  gtin13: p.sku,
-  nutrition: {
-    '@type': 'NutritionInformation',
-    servingSize: '100 g',
-    calories: nut.energy,
-    proteinContent: nut.protein,
-    carbohydrateContent: nut.carb,
-    fatContent: nut.fat,
-    sodiumContent: nut.sodium,
-    sugarContent: nut.sugar,
-  },
-};
-
+// Chưa xuất Product rich-result JSON-LD cho tới khi có dữ liệu Offer/review xác minh.
 const chips = [p.weight, 'Không chất bảo quản', 'ISO 22000:2018', 'Made in Vietnam'];
 ---
 
-<BaseLayout title={`${p.name} — Rồng Vàng Hoàng Gia`} description={p.tagline} canonical={url} image={p.image} jsonLd={schema}>
+<BaseLayout title={`${p.name} — Rồng Vàng Hoàng Gia`} description={p.tagline} canonical={url} image={p.image}>
   <div class="pw" style={`--pa:${p.accent};--pa-ink:${p.accentInk};--pa-soft:${p.accentSoft}`}>
     <!-- HERO -->
     <section class="pw-hero">
@@ -60,7 +38,7 @@ const chips = [p.weight, 'Không chất bảo quản', 'ISO 22000:2018', 'Made i
               {chips.map((c) => <li>{c}</li>)}
             </ul>
             <div class="pw-hero__ctas">
-              <a class="rvhg-btn pw-btn" href="https://shopee.vn/" target="_blank" rel="noopener noreferrer">Mua trên Shopee</a>
+              <a class="rvhg-btn pw-btn" href="/lien-he/">Hỏi nơi bán</a>
               <a class="rvhg-btn--link" href="/diem-ban-rong-vang-hoang-gia/">Tìm điểm bán  ›</a>
             </div>
           </div>
@@ -181,10 +159,9 @@ const chips = [p.weight, 'Không chất bảo quản', 'ISO 22000:2018', 'Made i
     <section class="rvhg-section rvhg-band-night rvhg-section--tight">
       <div class="rvhg-container pw-cta" data-reveal>
         <h2>Đặt mua {p.name}.</h2>
-        <p>Phân phối tại BigC, WinMart, AEON, Lotte, Co.opmart, MM Mega Market, Lan Chi — hoặc trên Shopee và TikTok Shop.</p>
+        <p>Liên hệ để xác nhận điểm bán và tình trạng sản phẩm tại thời điểm mua.</p>
         <div class="pw-cta__buttons">
-          <a class="rvhg-btn" href="https://shopee.vn/" target="_blank" rel="noopener noreferrer">Mua trên Shopee</a>
-          <a class="rvhg-btn rvhg-btn--ghost" href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok Shop</a>
+          <a class="rvhg-btn" href="/lien-he/">Hỏi nơi bán</a>
           <a class="rvhg-btn--link" href="/diem-ban-rong-vang-hoang-gia/">Tìm điểm bán  ›</a>
         </div>
         <p class="pw-cta__meta">{p.weight} · Mã vạch {p.sku} · {COMPANY.legalName}</p>
