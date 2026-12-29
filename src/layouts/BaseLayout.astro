@@ -91,6 +91,35 @@ const FB_PIXEL = import.meta.env.PUBLIC_FB_PIXEL ?? '';
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
           gtag('config', GA_ID);
+          // Measure intent, not a completed lead/order. No contact, query,
+          // full URL, user-entered value, or destination number in events.
+          // Delegation survives ClientRouter navigations; guard binds once.
+          if (!window.__rvhgIntentBound) {
+            window.__rvhgIntentBound = true;
+            document.addEventListener('click', function (e) {
+              if (!(e.target instanceof Element)) return;
+              var a = e.target.closest('a[href]');
+              if (!a) return;
+              var href = a.getAttribute('href') || '';
+              var event = '';
+              if (/^tel:/i.test(href)) event = 'click_hotline';
+              else {
+                try {
+                  var url = new URL(href, window.location.origin);
+                  var host = url.hostname.toLowerCase();
+                  var path = url.pathname.replace(/\/$/, '');
+                  if (host === 'zalo.me') event = 'click_zalo';
+                  else if (host === 'maps.app.goo.gl' || host === 'maps.google.com' || (host === 'www.google.com' && path.startsWith('/maps'))) event = 'click_map';
+                  else if (url.origin === window.location.origin && path === '/diem-ban-rong-vang-hoang-gia') event = 'click_point_of_sale';
+                  else if (url.origin === window.location.origin && path === '/gio-qua-tet-doanh-nghiep') event = 'click_b2b';
+                  else if (a.getAttribute('data-rvhg-event') === 'download_catalog') event = 'download_catalog';
+                  else if (a.getAttribute('data-rvhg-event') === 'click_retailer') event = 'click_retailer';
+                } catch (_) { return; }
+              }
+              if (event) gtag('event', event);
+            });
+          }
+
         </script>
       </>
     )}

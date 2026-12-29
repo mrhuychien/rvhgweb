@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import LegacyImg from '../components/LegacyImg.astro';
 import Motion from '../components/Motion.astro';
-import { SITE, REASONS, FEATURED, DISTRIBUTION_LOGOS, MEDIA_LOGOS, YEARS_EXPERIENCE } from '../data/site';
+import { REASONS, FEATURED, DISTRIBUTION_LOGOS, MEDIA_LOGOS, YEARS_EXPERIENCE } from '../data/site';
 import { POWDERS, POWDER_SINGLES, assetUrl } from '../data/powders';
 
 const lines = (await getCollection('productCategories')).sort((a, b) => a.data.order - b.data.order);
@@ -24,8 +24,8 @@ const HERO_SLIDES = [
   {
     image: '/images/hero/tet-thay-rong-vang-hoang-gia.webp',
     alt: 'Thấy Rồng Vàng Hoàng Gia là thấy Tết — mâm quà Tết bánh đậu xanh Rồng Vàng Hoàng Gia bên cành đào và gia đình sum vầy',
-    title: { l1: 'Thấy Rồng Vàng Hoàng Gia', l2: 'là ', hl: 'thấy Tết' },
-    sub: 'Bánh đậu xanh OCOP 5 sao Quốc gia — chất lượng đỉnh cao được khẳng định.',
+    title: { l1: 'Bánh đậu xanh Hải Dương', l2: '', hl: 'Rồng Vàng Hoàng Gia' },
+    sub: 'Thấy Rồng Vàng Hoàng Gia là thấy Tết. Khám phá hương vị đặc sản Hải Dương.',
   },
   {
     image: '/images/legacy/hero-home.jpg',
@@ -51,7 +51,7 @@ const powderSlides = [
     image: POWDERS['botdx-rauma-khongduong'].image,
     name: 'Không thêm đường',
     tag: 'Plant based',
-    desc: 'Rau má & sữa dừa — thuần thực vật, đạm cao, loại bỏ hoàn toàn đường.',
+    desc: 'Rau má & sữa dừa — thuần thực vật, đạm cao, không thêm đường.',
     accent: '#3f7d4e',
     accentInk: '#2c5c39',
   },
@@ -59,8 +59,9 @@ const powderSlides = [
 ---
 
 <BaseLayout
-  title="Bánh đậu xanh OCOP 5 sao Quốc gia"
-  description={SITE.shortDescription}
+  title="Bánh đậu xanh Hải Dương chính hãng"
+  description="Bánh đậu xanh Hải Dương Rồng Vàng Hoàng Gia. Khám phá các dòng bánh, quà Tết, quà biếu doanh nghiệp và tìm điểm bán chính thức."
+  canonical="/"
 >
   <!-- 1 · HERO — dark lacquer band + 3D imperial gold dust -->
   <section class="rvhg-hero3d rvhg-band-night">
@@ -102,7 +103,9 @@ const powderSlides = [
       <div class="gold-rule rvhg-rule--center"></div>
       <div class="rvhg-hero3d__ctas">
         <a class="rvhg-btn" href="/san-pham/">Khám phá sản phẩm</a>
-        <a class="rvhg-btn--link" href="/gioi-thieu/">Câu chuyện thương hiệu  ›</a>
+        <a class="rvhg-btn--link" href="/danh-muc-san-pham/banh-dau-xanh-tet/">Quà Tết ›</a>
+        <a class="rvhg-btn--link" href="/gio-qua-tet-doanh-nghiep/">Quà doanh nghiệp ›</a>
+        <a class="rvhg-btn--link" href="/diem-ban-rong-vang-hoang-gia/">Tìm điểm bán ›</a>
       </div>
 
       <!-- Băng ảnh chủ đề: tự chạy, dùng lại cơ chế [data-slider] có sẵn trong
@@ -137,9 +140,9 @@ const powderSlides = [
       </div>
 
       <ul class="rvhg-hero3d__stats">
-        <li><span class="rvhg-countup" data-countup={YEARS_EXPERIENCE} data-years-since="1997">{YEARS_EXPERIENCE}</span><small>Năm kinh nghiệm</small></li>
+        <li><span data-years-since="1997">{YEARS_EXPERIENCE}</span><small>Năm kinh nghiệm</small></li>
         <li><span>5★</span><small>OCOP Quốc gia</small></li>
-        <li><span class="rvhg-countup" data-countup="6">6</span><small>Thị trường xuất khẩu</small></li>
+        <li><span>6</span><small>Thị trường xuất khẩu</small></li>
         <li><span>ISO</span><small>22000:2018</small></li>
       </ul>
     </div>

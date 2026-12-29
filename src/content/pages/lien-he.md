@@ -21,10 +21,7 @@ standalone: true
 
 ## Mua hàng online
 
-Quý khách có thể mua sản phẩm chính hãng Rồng Vàng Hoàng Gia trên:
-
-- [**Shopee** — tìm "Rồng Vàng Hoàng Gia"](https://shopee.vn/search?keyword=R%E1%BB%93ng%20V%C3%A0ng%20Ho%C3%A0ng%20Gia)
-- [**TikTok Shop** — tìm "Rồng Vàng Hoàng Gia"](https://www.tiktok.com/search?q=R%E1%BB%93ng%20V%C3%A0ng%20Ho%C3%A0ng%20Gia)
+Vui lòng liên hệ hotline công khai để xác nhận gian hàng chính thức hoặc xem [điểm bán](/diem-ban-rong-vang-hoang-gia/).
 
 ## Hợp tác phân phối
 

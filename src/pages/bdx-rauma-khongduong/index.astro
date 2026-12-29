@@ -4,7 +4,6 @@ import LegacyImg from '../../components/LegacyImg.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Motion from '../../components/Motion.astro';
 import { COMPANY } from '../../data/site';
-import { productSchema } from '../../data/jsonld';
 import { POWDERS, POWDER_NOSUGAR, POWDER_SINGLES, assetUrl } from '../../data/powders';
 
 const url = '/bdx-rauma-khongduong/';
@@ -13,25 +12,12 @@ const singles = POWDER_SINGLES.map((s) => POWDERS[s]);
 
 const title = 'Bột đậu xanh không thêm đường — Rau má & Sữa dừa';
 const description =
-  'Dòng bột đậu xanh không thêm đường Rồng Vàng Hoàng Gia — rau má và sữa dừa, thuần thực vật (plant-based), đạm cao, loại bỏ hoàn toàn đường. Hũ 500 g.';
+  'Dòng bột đậu xanh không thêm đường Rồng Vàng Hoàng Gia — rau má và sữa dừa, thuần thực vật (plant-based), đạm cao. Hũ 500 g.';
 
-const jsonLd = items.map((p) => ({
-  ...productSchema({ name: p.name, description: p.tagline, images: [assetUrl(p.image)], category: 'Bột đậu xanh', sku: p.sku, url }),
-  gtin13: p.sku,
-  nutrition: {
-    '@type': 'NutritionInformation',
-    servingSize: '100 g',
-    calories: p.nutrition.energy,
-    proteinContent: p.nutrition.protein,
-    carbohydrateContent: p.nutrition.carb,
-    fatContent: p.nutrition.fat,
-    sodiumContent: p.nutrition.sodium,
-    sugarContent: p.nutrition.sugar,
-  },
-}));
+// Chưa xuất Product rich-result JSON-LD khi Offer/review chưa được xác minh.
 ---
 
-<BaseLayout title={title} description={description} canonical={url} image={items[0].image} jsonLd={jsonLd}>
+<BaseLayout title={title} description={description} canonical={url} image={items[0].image}>
   <div class="ns">
     <!-- HERO -->
     <section class="ns-hero">
@@ -42,7 +28,7 @@ const jsonLd = items.map((p) => ({
           <p class="rvhg-eyebrow ns-eyebrow">Không thêm đường · Plant based</p>
           <h1 class="ns-hero__title">Bột đậu xanh <span class="ns-gold">Không thêm đường</span></h1>
           <p class="ns-hero__lead">
-            Dòng sản phẩm tiên phong loại bỏ hoàn toàn đường — giữ trọn vị bùi nguyên bản của đậu xanh
+            Dòng sản phẩm không thêm đường — giữ trọn vị bùi nguyên bản của đậu xanh
             và nguồn dinh dưỡng thuần khiết cho lối sống xanh và gu thưởng thức nguyên bản.
           </p>
           <div class="gold-rule rvhg-rule--center gold-rule--draw"></div>
@@ -78,7 +64,7 @@ const jsonLd = items.map((p) => ({
         </header>
         <ul class="ns-why">
           <li class="ns-why__card" data-reveal>
-            <h3>Loại bỏ hoàn toàn đường</h3>
+            <h3>Không thêm đường</h3>
             <p>Công thức không thêm đường; vị ngọt nhẹ hoàn toàn đến từ nguyên liệu tự nhiên.</p>
           </li>
           <li class="ns-why__card" data-reveal style="--reveal-delay:80ms">
@@ -170,10 +156,9 @@ const jsonLd = items.map((p) => ({
     <section class="rvhg-section rvhg-band-night rvhg-section--tight">
       <div class="rvhg-container ns-cta" data-reveal>
         <h2>Đặt mua dòng không thêm đường.</h2>
-        <p>Có mặt tại BigC, WinMart, AEON, Lotte, Co.opmart, MM Mega Market, Lan Chi — hoặc trên Shopee và TikTok Shop.</p>
+        <p>Liên hệ để xác nhận điểm bán và tình trạng sản phẩm tại thời điểm mua.</p>
         <div class="ns-cta__buttons">
-          <a class="rvhg-btn" href="https://shopee.vn/" target="_blank" rel="noopener noreferrer">Mua trên Shopee</a>
-          <a class="rvhg-btn rvhg-btn--ghost" href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok Shop</a>
+          <a class="rvhg-btn" href="/lien-he/">Hỏi nơi bán</a>
           <a class="rvhg-btn--link" href="/diem-ban-rong-vang-hoang-gia/">Tìm điểm bán  ›</a>
         </div>
         <p class="ns-cta__meta">{COMPANY.legalName}</p>

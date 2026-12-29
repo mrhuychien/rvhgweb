@@ -20,6 +20,8 @@ faq:
 
 Cuối năm, một phòng làm việc có thể đầy những cuộc gọi, danh sách và thùng giấy. Khi chuẩn bị có trật tự, món quà đến tay đối tác vẫn giữ vẻ thong thả cần có: đúng tên, đúng lời chúc, đúng lúc người nhận có mặt.
 
+**Tư vấn quà Tết doanh nghiệp:** liên hệ Hà, bộ phận Kinh doanh, qua số [0973 713 350](tel:0973713350). Vui lòng chuẩn bị số lượng dự kiến, khoảng ngân sách và ngày cần nhận để trao đổi phương án.
+
 ## Một bản yêu cầu rõ giúp chọn đúng quà
 
 Trước khi hỏi giá, nên thống nhất trong doanh nghiệp những thông tin cơ bản: nhóm người nhận, số lượng dự kiến, mức chi mỗi phần và lịch giao mong muốn. Tách phần đã chắc chắn khỏi phần đang chờ duyệt để nhà cung cấp hiểu quy mô thực tế.
