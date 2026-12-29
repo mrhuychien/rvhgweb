@@ -2,6 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import BaseLayout from './BaseLayout.astro';
 import LegacyImg from '../components/LegacyImg.astro';
+import HeroMedia from '../components/HeroMedia.astro';
 import ProductTile from '../components/ProductTile.astro';
 import { breadcrumbSchema, faqSchema } from '../data/jsonld';
 import { COMPANY } from '../data/site';
@@ -36,9 +37,7 @@ if (d.faq.length > 0) jsonLd.push(faqSchema(d.faq));
       <div class="gold-rule rvhg-rule--center"></div>
     </div>
     {d.heroImage && (
-      <div class:list={['rvhg-line-hero__media', d.heroImageFull && 'rvhg-line-hero__media--full']}>
-        <LegacyImg src={d.heroImage} alt={d.heroImageAlt ?? d.title} width={2400} height={1350} sizes="100vw" loading="eager" fetchpriority="high" />
-      </div>
+      <HeroMedia src={d.heroImage} alt={d.heroImageAlt ?? d.title} tall={d.heroImageFull} />
     )}
   </section>
 
@@ -51,7 +50,7 @@ if (d.faq.length > 0) jsonLd.push(faqSchema(d.faq));
       </div>
       {d.storyImage && (
         <div class="rvhg-line-intro__media">
-          <LegacyImg src={d.storyImage} alt={d.title} width={1200} height={1500} sizes="(max-width: 768px) 100vw, 45vw" loading="lazy" />
+          <LegacyImg capNative src={d.storyImage} alt={d.title} width={1200} height={1500} sizes="(max-width: 768px) 100vw, 45vw" loading="lazy" />
         </div>
       )}
     </div>
@@ -205,36 +204,6 @@ if (d.faq.length > 0) jsonLd.push(faqSchema(d.faq));
     line-height: 1.65;
     color: var(--color-ink-soft);
   }
-  .rvhg-line-hero__media {
-    margin-top: 3rem;
-    width: 100%;
-  }
-  .rvhg-line-hero__media :global(img) {
-    width: 100%;
-    height: clamp(20rem, 55vw, 36rem);
-    object-fit: cover;
-    display: block;
-  }
-  /* Tranh bật heroImageFull có chữ in sẵn ở MÉP TRÊN, nên trần 36rem của rule
-     chung cắt vào chữ: ở 1440px ảnh cao tự nhiên 810px, khung 576px, cover bỏ
-     28,8% chia đều hai đầu — đo được 14,4% từ trên, xén ngang thân dòng "thấy
-     Rồng Vàng". Nới trần riêng lên 40rem (640px, chỉ cao hơn 64px) và dồn
-     khung ngắm lên 20% để phần cắt rơi xuống đáy — đáy là dải vải đỏ và tiền
-     vàng, mất ít hơn hẳn so với mất chữ. Các dòng sản phẩm khác giữ nguyên. */
-  .rvhg-line-hero__media--full :global(img) {
-    height: clamp(20rem, 55vw, 40rem);
-    object-position: 50% 20%;
-  }
-  /* Dưới ~570px, khung cao tối thiểu 20rem hẹp hơn tỉ lệ ảnh ngang, nên
-     object-fit: cover cắt mất hai mép — với tranh có chữ in sẵn thì đó là mất
-     chữ. `height: auto` trả khung về đúng tỉ lệ lấy từ width/height của chính
-     thẻ <img>. Phải đứng SAU rule --full ở trên: cùng độ đặc hiệu nên thứ tự
-     nguồn quyết định. Chỉ áp dụng cho trang bật heroImageFull, các dòng khác
-     giữ nguyên khung cao vốn là chủ ý bố cục. */
-  @media (max-width: 600px) {
-    .rvhg-line-hero__media--full :global(img) { height: auto; }
-  }
-
   /* Intro */
   .rvhg-line-intro {
     display: grid;

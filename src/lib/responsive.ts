@@ -29,7 +29,7 @@ function load(): Record<string, Entry> | null {
 
 export type Responsive = {
   /** srcset WebP, ví dụ "/_img/legacy/hero-home-640.webp 640w, …" */
-  srcset: string;
+  srcset?: string;
   /** Kích thước gốc — dùng làm width/height khi call site không truyền. */
   width: number;
   height: number;
@@ -40,13 +40,15 @@ export function responsive(src: string): Responsive | null {
   const m = load();
   if (!m) return null;
   const key = src.split('?')[0].split('#')[0];
-  const e = m[key];
-  if (!e || !e.v?.length) return null;
+  let decoded = key;
+  try { decoded = decodeURI(key); } catch {}
+  const e = m[key] ?? m[decoded];
+  if (!e) return null;
 
   // Manifest cũ (sinh trước khi có `b`) thì lui về cách suy ra từ tên file.
   const base = e.b ?? '/_img/' + key.replace(/^\/images\//, '').replace(/\.(jpe?g|png|webp)$/i, '');
   return {
-    srcset: e.v.map((w) => `${base}-${w}.webp ${w}w`).join(', '),
+    srcset: e.v?.length ? e.v.map((w) => `${base}-${w}.webp ${w}w`).join(', ') : undefined,
     width: e.w,
     height: e.h,
   };

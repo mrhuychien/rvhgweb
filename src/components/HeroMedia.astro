@@ -1,0 +1,42 @@
+---
+import LegacyImg from './LegacyImg.astro';
+import { responsive } from '../lib/responsive';
+
+interface Props {
+  src: string;
+  alt: string;
+  /** Long-form documents/graphics may use a taller display area, never enlargement. */
+  tall?: boolean;
+}
+const { src, alt, tall = false } = Astro.props;
+const original = responsive(src);
+const nativeW = original?.width ?? 640;
+const nativeH = original?.height ?? 480;
+// A responsive hero is a bounded illustration, not a background stretched to
+// viewport width. Crop-free display preserves text and product packaging.
+const maxW = Math.max(1, Math.floor(Math.min(nativeW, 1200, (tall ? 1000 : 640) * nativeW / nativeH)));
+const small = nativeW < 640;
+---
+<div class:list={['rvhg-hero-media', small && 'rvhg-hero-media--small']} style={`--hero-max:${maxW}px`} data-source-width={nativeW} data-source-height={nativeH}>
+  <LegacyImg src={src} alt={alt} width={nativeW} height={nativeH} sizes={`(max-width: ${maxW + 32}px) calc(100vw - 32px), ${maxW}px`} loading="eager" fetchpriority="high" />
+</div>
+<style>
+  .rvhg-hero-media {
+    margin: clamp(1.5rem,4vw,3rem) auto 0;
+    width: min(calc(100% - 2rem), var(--hero-max));
+    overflow: hidden;
+    border-radius: var(--radius-card, 8px);
+    background: var(--color-paper-tint, #f7f3ea);
+  }
+  .rvhg-hero-media :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+  .rvhg-hero-media--small {
+    /* Compact editorial illustration: no viewport strip or empty frame. */
+    margin-top: clamp(1rem, 2vw, 1.5rem);
+    border: 1px solid var(--color-line-soft, #e5ddd1);
+  }
+</style>

@@ -42,7 +42,7 @@ const fallbackStyle = accent
 <Wrapper class:list={['rvhg-tile', href && 'rvhg-tile--link']} href={href}>
   <div class="rvhg-tile__media">
     {image ? (
-      <LegacyImg src={image} alt={name} width={600} height={600} loading={loading} sizes="(max-width: 600px) 50vw, 25vw" />
+      <LegacyImg capNative src={image} alt={name} width={600} height={600} loading={loading} sizes="(max-width: 600px) 50vw, 25vw" />
     ) : (
       <div class="rvhg-tile__plate" style={fallbackStyle} aria-hidden="true">
         <span>{initials || '※'}</span>
@@ -69,15 +69,17 @@ const fallbackStyle = accent
     background: var(--color-paper-tint);
     border-radius: var(--radius-card);
     overflow: hidden;
+    display: grid;
+    place-items: center;
   }
   .rvhg-tile__media :global(img) {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     transition: transform 0.4s ease;
   }
   .rvhg-tile:hover .rvhg-tile__media :global(img) {
-    transform: scale(1.03);
+    transform: none;
   }
   .rvhg-tile__plate {
     width: 100%;
