@@ -35,7 +35,7 @@ export const COMPANY = {
   factorySize: '6.200 m²',
   workforce: '100–150 công nhân',
   iso: 'ISO 22000:2018 — HA 394/4.26.CIV (Quacert, hiệu lực 08/08/2026–07/08/2029)',
-  ocop: 'OCOP 5 sao Quốc gia 2024 — bánh đậu xanh đầu tiên và duy nhất',
+  ocop: 'OCOP 5 sao Quốc gia: bánh đậu xanh (2024), bánh đậu trà xanh và bánh đậu sầu riêng (2025)',
   factoryAddress: 'Đường An Lưu, Cụm Công nghiệp Cẩm Thượng, phường Thành Đông, thành phố Hải Phòng, Việt Nam',
   showrooms: ['209C Tuệ Tĩnh, TP Hải Dương', '9 Bạch Đằng, TP Hải Dương'],
   phone: '0934362658',
@@ -129,11 +129,11 @@ export const REASONS: { title: string; body: string }[] = [
   },
   {
     title: 'Nguyên liệu chất lượng',
-    body: 'Khắt khe tuyển chọn những nguyên liệu chất lượng cao nhất, minh bạch nguồn gốc và đảm bảo sức khoẻ.',
+    body: 'Chú trọng lựa chọn nguyên liệu và minh bạch thông tin sản phẩm trên nhãn.',
   },
   {
-    title: 'Công thức bí truyền',
-    body: 'Công thức làm bánh được chân truyền từ những nghệ nhân làm bánh dâng Vua khi xưa, đảm bảo hương vị truyền thống.',
+    title: 'Hương vị truyền thống',
+    body: 'Gìn giữ nét đặc trưng của bánh đậu xanh Hải Dương qua hành trình phát triển thương hiệu.',
   },
   {
     title: 'ISO 22000:2018',
@@ -152,12 +152,12 @@ export const REASONS: { title: string; body: string }[] = [
     body: 'Bao bì sang trọng, lịch lãm, đa dạng cho nhu cầu làm quà biếu, quà tặng, cưới hỏi, lễ Tết.',
   },
   {
-    title: 'Xuất khẩu Nhật Bản',
-    body: 'Sản phẩm chất lượng được xuất khẩu sang những thị trường khó tính nhất thế giới: Nhật Bản, Mỹ, Anh, Hàn, Canada.',
+    title: 'Đặc sản Việt Nam',
+    body: 'Món quà mang hương vị Hải Dương đến với người yêu đặc sản Việt.',
   },
   {
-    title: 'Hàng triệu khách hàng',
-    body: 'Hàng triệu khách hàng đã tin dùng, sử dụng và yêu thích sản phẩm truyền thống của chúng tôi.',
+    title: 'Gìn giữ vị quê hương',
+    body: 'Bánh đậu xanh gắn với những chén trà, lời chúc và món quà gửi tới người thân.',
   },
 ];
 
@@ -208,7 +208,7 @@ export const ANCHORS = {
   khaiDinh1918:
     'Năm 1918, vua Khải Định trong chuyến tuần du miền Bắc kinh lý trấn Hải Dương; người dân dâng bánh đậu xanh, nhà vua ban sắc phong "Bánh Ngon" và ấn chỉ Rồng Vàng của Hoàng Gia.',
   ocop5Sao:
-    'Năm 2024, bánh đậu xanh Rồng Vàng Hoàng Gia là sản phẩm bánh đậu xanh đầu tiên và duy nhất cả nước đạt chứng nhận OCOP 5 sao Quốc gia.',
+    'Bánh đậu xanh Rồng Vàng Hoàng Gia được công nhận OCOP 5 sao Quốc gia năm 2024 (Quyết định 2171, 04/07/2024); bánh đậu trà xanh và bánh đậu sầu riêng năm 2025 (Quyết định 2361, 26/06/2025). Phạm vi cần đối chiếu theo sản phẩm thực tế.',
   iso22000:
     'Toàn bộ quy trình sản xuất đạt chứng nhận quốc tế ISO 22000:2018 (HA 394/4.26.CIV) do Quacert cấp, hiệu lực từ 08/08/2026 đến 07/08/2029.',
 } as const;
