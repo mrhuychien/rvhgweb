@@ -94,6 +94,10 @@
     { "source": "/san-pham/bot-dau-xanh-dinh-duong/", "destination": "/danh-muc-san-pham/bot-dau/", "permanent": true },
     { "source": "/san-pham/che-dau-den-cot-dua/",     "destination": "/danh-muc-san-pham/bot-dau/", "permanent": true },
 
+    { "source": "/cau-chuyen-san-pham-rong-vang-hoang-gia/", "destination": "/cau-chuyen-san-pham-rong-vang-hoang-gia-2/", "permanent": true },
+    { "source": "/danh-muc-san-pham/banh-dau-xanh-qua-tang/", "destination": "/danh-muc-san-pham/banh-dau-xanh-thuong-hang/", "permanent": true },
+    { "source": "/shop/", "destination": "/san-pham/", "permanent": true },
+
     { "source": "/san-pham/:slug/index.html", "destination": "/san-pham/:slug/", "permanent": true },
     { "source": "/san-pham/:slug/", "destination": "/san-pham/", "permanent": true },
     { "source": "/og/product/:slug.png", "destination": "/og-default.png", "permanent": true }

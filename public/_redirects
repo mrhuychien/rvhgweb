@@ -114,6 +114,12 @@
 /san-pham/bot-dau-xanh-dinh-duong /danh-muc-san-pham/bot-dau/ 308
 /san-pham/che-dau-den-cot-dua/ /danh-muc-san-pham/bot-dau/ 308
 /san-pham/che-dau-den-cot-dua /danh-muc-san-pham/bot-dau/ 308
+/cau-chuyen-san-pham-rong-vang-hoang-gia/ /cau-chuyen-san-pham-rong-vang-hoang-gia-2/ 308
+/cau-chuyen-san-pham-rong-vang-hoang-gia /cau-chuyen-san-pham-rong-vang-hoang-gia-2/ 308
+/danh-muc-san-pham/banh-dau-xanh-qua-tang/ /danh-muc-san-pham/banh-dau-xanh-thuong-hang/ 308
+/danh-muc-san-pham/banh-dau-xanh-qua-tang /danh-muc-san-pham/banh-dau-xanh-thuong-hang/ 308
+/shop/ /san-pham/ 308
+/shop /san-pham/ 308
 /san-pham/:slug/index.html /san-pham/:slug/ 308
 /san-pham/:slug/ /san-pham/ 308
 /san-pham/:slug /san-pham/ 308
