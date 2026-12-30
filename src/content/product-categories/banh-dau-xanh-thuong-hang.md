@@ -1,20 +1,20 @@
 ---
 title: 'Bánh đậu xanh thượng hạng'
-eyebrow: 'OCOP 5 sao Quốc gia'
+eyebrow: 'Đặc sản Hải Dương'
 tagline: 'Đỉnh cao của bánh đậu xanh truyền thống Hải Dương.'
-description: 'Dòng thượng hạng — đậu xanh tuyển chọn, kết cấu mềm mịn, hộp tre cao cấp. Sản phẩm bánh đậu xanh duy nhất đạt OCOP 5 sao Quốc gia 2024.'
-quickAnswer: 'Dòng bánh đậu xanh thượng hạng là đỉnh cao của bánh đậu xanh Rồng Vàng Hoàng Gia — đậu xanh tuyển chọn, kết cấu mềm mịn, đóng hộp tre và hộp quà cao cấp. Đây là sản phẩm bánh đậu xanh đầu tiên và duy nhất cả nước đạt OCOP 5 sao Quốc gia 2024, đạt ISO 22000:2018 và đã xuất khẩu sang Nhật, Mỹ, Anh, Hàn, Canada.'
+description: 'Dòng bánh đậu xanh thượng hạng Rồng Vàng Hoàng Gia — nguyên bản, trà xanh và sầu riêng, cùng các lựa chọn hộp quà đặc sản Hải Dương.'
+quickAnswer: 'Dòng thượng hạng giới thiệu bánh đậu xanh Rồng Vàng Hoàng Gia với hương vị nguyên bản, trà xanh, sầu riêng và các lựa chọn bao bì quà tặng. Bánh đậu xanh được công nhận OCOP 5 sao Quốc gia năm 2024; bánh đậu trà xanh và bánh đậu sầu riêng được công nhận năm 2025. Khi chọn mua, cần đối chiếu thông tin của từng sản phẩm và quy cách hộp cụ thể.'
 faq:
   - q: 'OCOP 5 sao Quốc gia là gì?'
-    a: 'OCOP (Mỗi xã một sản phẩm) là chương trình đánh giá sản phẩm nông thôn tiêu biểu; 5 sao là phân hạng cao nhất, do Trung ương công nhận và đủ tiêu chuẩn xuất khẩu. Bánh đậu xanh Rồng Vàng Hoàng Gia là sản phẩm bánh đậu xanh đầu tiên và duy nhất cả nước đạt mức này (2024).'
+    a: 'OCOP (Mỗi xã một sản phẩm) đánh giá và phân hạng từng sản phẩm; 5 sao là phân hạng cao nhất. Bánh đậu xanh Rồng Vàng Hoàng Gia được công nhận theo Quyết định 2171 ngày 04/07/2024; bánh đậu trà xanh và bánh đậu sầu riêng theo Quyết định 2361 ngày 26/06/2025. OCOP không thay thế các yêu cầu nhập khẩu tại từng thị trường và không chứng minh mọi quy cách hộp quà đều được chứng nhận.'
   - q: 'Bánh đậu xanh thượng hạng khác dòng truyền thống ở điểm nào?'
-    a: 'Dòng thượng hạng dùng đậu tuyển chọn kỹ, kết cấu mềm mịn hơn và bao bì quà tặng cao cấp (hộp tre, hộp quà OCOP). Dòng truyền thống cùng công thức nhưng đóng gói mộc mạc, giá tiệm cận cho dùng hằng ngày.'
+    a: 'Dòng thượng hạng có nhiều lựa chọn bao bì quà tặng, trong đó có hộp tre; dòng truyền thống hướng đến nhu cầu dùng hằng ngày. Thành phần, quy cách và giá nên được đối chiếu theo từng sản phẩm khi mua.'
   - q: 'Bánh đậu xanh thượng hạng gồm những loại nào?'
     a: 'Gồm hộp quà OCOP 5 sao, hộp quà tre cao cấp, bánh đậu Tiến vua, bánh thượng hạng 300 g và 170 g, cùng hộp Mix vị thượng hạng 510 g — hợp cả để dùng và làm quà biếu.'
   - q: 'Bánh đậu xanh thượng hạng có làm quà biếu được không?'
     a: 'Rất hợp làm quà. Hộp tre và hộp quà OCOP 5 sao thiết kế sang trọng, thích hợp biếu Tết, cưới hỏi, đối tác và mang đi nước ngoài làm quà đặc sản Việt Nam.'
   - q: 'Mua bánh đậu xanh thượng hạng ở đâu?'
-    a: 'Có tại các siêu thị lớn (BigC/GO!, WinMart, AEON, Lotte, Co.opmart, MegaMarket, Lan Chi), trên Shopee và TikTok Shop, và tại showroom 209C Tuệ Tĩnh, 9 Bạch Đằng (TP Hải Dương). Hotline/Zalo 0934362658.'
+    a: 'Tham khảo trang Điểm bán của thương hiệu để tìm hệ thống siêu thị và showroom. Quý khách nên kiểm tra mẫu và tình trạng hàng trước khi đến mua. Hotline 0934362658.'
 order: 1
 heroImage: '/images/legacy/hop-5-sao-web.jpg'
 cardImage: '/images/legacy/card-thuong-hang.jpg'
@@ -22,12 +22,12 @@ storyImage: '/images/legacy/banh-dau-xanh-hop-tre-cao-cap-rong-vang-hoang-gia.jp
 accent: '#C8A04D'
 oldUrl: 'https://www.rongvanghoanggia.com/danh-muc-san-pham/banh-dau-xanh-thuong-hang/'
 certifications:
-  - title: 'OCOP 5 sao Quốc gia 2024'
-    body: 'Sản phẩm bánh đậu xanh đầu tiên và duy nhất cả nước đạt phân hạng OCOP 5 sao — chứng nhận cao nhất của Chương trình "Mỗi xã một sản phẩm".'
+  - title: 'Dấu mốc OCOP theo sản phẩm'
+    body: 'Bánh đậu xanh: Quyết định 2171 ngày 04/07/2024. Bánh đậu trà xanh và bánh đậu sầu riêng: Quyết định 2361 ngày 26/06/2025. Phạm vi công nhận cần đối chiếu theo sản phẩm thực tế.'
   - title: 'ISO 22000:2018'
     body: 'Hệ thống quản lý an toàn thực phẩm theo tiêu chuẩn quốc tế — chứng chỉ HA 394/4.26.CIV do Quacert cấp, hiệu lực từ 08/08/2026 đến 07/08/2029.'
-  - title: 'Xuất khẩu 5 quốc gia'
-    body: 'Hiện diện trên kệ Nhật Bản, Hoa Kỳ, Anh, Hàn Quốc và Canada — đáp ứng tiêu chuẩn an toàn thực phẩm khắt khe nhất.'
+  - title: 'Thông tin trên bao bì'
+    body: 'Khi chọn quà, kiểm tra tên sản phẩm, thành phần, quy cách, hạn sử dụng và hướng dẫn bảo quản trên nhãn của hộp thực tế.'
 selfDeclarations:
   - label: 'Bản tự công bố 01 — Bánh đậu xanh (PDF)'
     href: 'https://drive.google.com/file/d/1I6mVj6dZ2xZl2SA_ScMIpMEvVhfwsS8G/view?usp=sharing'
@@ -38,7 +38,6 @@ selfDeclarations:
 products:
   - name: 'Hộp quà OCOP 5 sao Quốc gia'
     image: '/images/legacy/hop-5-sao-web.jpg'
-    isOcop5Star: true
   - name: 'Hộp quà tre cao cấp'
     image: '/images/legacy/banh-dau-xanh-hop-tre-cao-cap-rong-vang-hoang-gia.jpg'
   - name: 'Bánh đậu thượng hạng Tiến vua'
@@ -83,6 +82,6 @@ products:
     weight: '900g'
 ---
 
-Dòng thượng hạng là tinh tuý của Rồng Vàng Hoàng Gia — đậu xanh được tuyển chọn kỹ nhất, độ ngọt thanh, kết cấu mềm mịn, kết hợp ba hương vị truyền thống và hai hương vị bản lĩnh: nguyên bản, trà xanh và sầu riêng.
+Dòng thượng hạng của Rồng Vàng Hoàng Gia gồm các lựa chọn bánh đậu xanh nguyên bản, trà xanh, sầu riêng và hộp quà với nhiều kiểu bao bì.
 
-Đây là dòng sản phẩm gắn với chứng nhận **OCOP 5 sao Quốc gia 2024** — bánh đậu xanh đầu tiên và duy nhất cả nước đạt phân hạng cao nhất, được đóng gói trong hộp tre cao cấp xứng tầm để biếu tặng đối tác, gia đình trong những dịp trọng đại.
+Bánh đậu xanh Rồng Vàng Hoàng Gia được công nhận OCOP 5 sao Quốc gia năm 2024; bánh đậu trà xanh và bánh đậu sầu riêng được công nhận năm 2025. Xem [thông tin và nguồn đối chiếu các mốc OCOP](/banh-dau-tra-xanh-banh-dau-sau-rieng-rong-vang-hoang-gia-dat-ocop-5-sao-quoc-gia/). Chứng nhận áp dụng theo phạm vi sản phẩm được công nhận, không phải mặc định cho mọi quy cách hay cấu hình hộp quà.

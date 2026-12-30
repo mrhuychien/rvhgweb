@@ -3,18 +3,18 @@ title: 'Bánh đậu xanh Tết'
 eyebrow: 'Quà biếu Tết'
 tagline: 'Lộc vàng, phúc đầy — gửi trao trong từng hộp quà.'
 description: 'Bộ sưu tập quà Tết Rồng Vàng Hoàng Gia — chĩnh vàng, thỏi vàng, đồng tiền, hồ lô, giỏ quà cao cấp. Lộc vàng đầu năm cho mọi gia đình.'
-quickAnswer: 'Quà Tết Rồng Vàng Hoàng Gia là bộ sưu tập hộp và giỏ quà bánh đậu xanh cao cấp — chĩnh vàng, thỏi vàng, hồ lô, Long phụng liên hoa, Ngũ phúc lâm môn — với lõi sản phẩm là bánh đậu xanh OCOP 5 sao Quốc gia. Đây là lựa chọn quà Tết đặc sản Việt Nam ý nghĩa để biếu gia đình, đối tác và người thân xa quê.'
+quickAnswer: 'Quà Tết Rồng Vàng Hoàng Gia giới thiệu bộ sưu tập hộp và giỏ quà bánh đậu xanh — chĩnh vàng, thỏi vàng, hồ lô, Long phụng liên hoa và Ngũ phúc lâm môn. Thành phần, quy cách, tình trạng hàng và phạm vi chứng nhận cần được xác nhận theo cấu hình quà cụ thể.'
 faq:
   - q: 'Nên chọn hộp quà Tết bánh đậu xanh nào để biếu?'
-    a: 'Biếu đối tác nên chọn hộp quà OCOP 5 sao hoặc hộp tre cao cấp; biếu gia đình, họ hàng hợp với các giỏ quà Long phụng liên hoa, Ngũ phúc lâm môn, Tài lộc phú quý. Tất cả đều lấy bánh đậu xanh OCOP 5 sao làm lõi.'
+    a: 'Có thể tham khảo hộp tre cao cấp để biếu đối tác hoặc các giỏ quà Long phụng liên hoa, Ngũ phúc lâm môn, Tài lộc phú quý cho gia đình. Kiểm tra thành phần, quy cách và phạm vi chứng nhận của sản phẩm bên trong trước khi chọn.'
   - q: 'Vì sao bánh đậu xanh là quà Tết đặc sản ý nghĩa?'
-    a: 'Bánh đậu xanh là đặc sản tiến vua của Hải Dương; sắc vàng tượng trưng tài lộc, vị ngọt cho một năm sung túc. Hộp quà OCOP 5 sao vừa sang trọng vừa mang câu chuyện văn hoá Xứ Đông — món quà Tết vừa đẹp vừa có chiều sâu.'
+    a: 'Bánh đậu xanh gắn với văn hóa ẩm thực Hải Dương; sắc vàng gợi lời chúc tài lộc, hương vị quen thuộc gợi nhớ quê hương. Mỗi hộp quà là một cách gửi lời chúc đầu năm.'
   - q: 'Có đặt quà Tết số lượng lớn cho doanh nghiệp không?'
-    a: 'Có. Rồng Vàng Hoàng Gia nhận đặt quà Tết số lượng lớn cho doanh nghiệp, kèm tuỳ chọn in ấn và thiệp theo yêu cầu. Liên hệ hotline/Zalo 0934362658 để được báo giá và tư vấn.'
+    a: 'Quý doanh nghiệp có thể liên hệ bộ phận kinh doanh để xác nhận lựa chọn mẫu, số lượng, nhu cầu in ấn hoặc thiệp, thời gian giao và báo giá. Hotline 0934362658.'
   - q: 'Quà Tết bánh đậu xanh bảo quản và vận chuyển thế nào?'
-    a: 'Bánh khô, đóng hộp kín nên dễ bảo quản và vận chuyển; để nơi khô ráo, thoáng mát, tránh nắng và ẩm. Sản phẩm gửi đi xa, kể cả ra nước ngoài làm quà, vẫn giữ tốt hương vị trong hạn sử dụng.'
+    a: 'Tuân thủ hạn sử dụng và hướng dẫn bảo quản trên nhãn từng sản phẩm, tránh nhiệt và ẩm trong vận chuyển. Khi mang quà ra nước ngoài, cần kiểm tra yêu cầu nhập khẩu của nơi đến.'
   - q: 'Mua quà Tết Rồng Vàng Hoàng Gia ở đâu?'
-    a: 'Mua tại hệ thống siêu thị lớn, trên Shopee và TikTok Shop, hoặc showroom 209C Tuệ Tĩnh và 9 Bạch Đằng (TP Hải Dương). Nên đặt sớm dịp cận Tết để chủ động số lượng — hotline/Zalo 0934362658.'
+    a: 'Tham khảo trang Điểm bán để tìm hệ thống siêu thị hoặc showroom; xác nhận mẫu và số lượng với điểm mua trước khi đến. Hotline 0934362658.'
 order: 2
 heroImage: '/images/hero/tet-thay-rong-vang-hoang-gia.webp'
 heroImageAlt: 'Thấy Rồng Vàng Hoàng Gia là thấy Tết — mâm quà Tết bánh đậu xanh Rồng Vàng Hoàng Gia bên cành đào và gia đình sum vầy'
@@ -24,12 +24,12 @@ storyImage: '/images/legacy/long-phung-lien-hoa-300x300.jpg'
 accent: '#8B2E2E'
 oldUrl: 'https://www.rongvanghoanggia.com/danh-muc-san-pham/banh-dau-xanh-tet/'
 certifications:
-  - title: 'OCOP 5 sao Quốc gia 2024'
-    body: 'Lõi sản phẩm bánh đậu xanh trong các hộp quà Tết là sản phẩm OCOP 5 sao — biểu tượng đỉnh cao của đặc sản Việt.'
+  - title: 'Dấu mốc OCOP theo sản phẩm'
+    body: 'Bánh đậu xanh được công nhận OCOP 5 sao Quốc gia năm 2024; bánh đậu trà xanh và bánh đậu sầu riêng được công nhận năm 2025. Kiểm tra sản phẩm bên trong từng hộp hoặc giỏ quà để xác định phạm vi chứng nhận.'
   - title: 'ISO 22000:2018'
-    body: 'Mỗi hộp quà Tết đều được sản xuất trong cùng dây chuyền an toàn thực phẩm quốc tế ISO 22000:2018.'
-  - title: 'Hồ sơ tự công bố đầy đủ'
-    body: 'Tất cả 8 hương vị bánh đậu xanh trong dòng quà Tết đều có bản tự công bố sản phẩm gửi cơ quan quản lý nhà nước.'
+    body: 'Chứng nhận hệ thống quản lý an toàn thực phẩm ISO 22000:2018 của Công ty Cổ phần Hoàng Giang, số HA 394/4.26.CIV, phạm vi sản xuất bánh đậu xanh và bột đậu uống liền.'
+  - title: 'Hồ sơ tự công bố'
+    body: 'Tham khảo các hồ sơ liên quan được công khai bên dưới và đối chiếu tên, thành phần, quy cách trên nhãn sản phẩm cụ thể.'
 selfDeclarations:
   - label: 'Bản tự công bố 01 — Bánh đậu xanh (PDF)'
     href: 'https://drive.google.com/file/d/1I6mVj6dZ2xZl2SA_ScMIpMEvVhfwsS8G/view?usp=sharing'
@@ -56,7 +56,6 @@ products:
   # --- Đang lưu hành ---
   - name: 'Hộp quà OCOP 5 sao Quốc gia'
     image: '/images/legacy/hop-5-sao-web.jpg'
-    isOcop5Star: true
   - name: 'Hộp quà tre cao cấp'
     image: '/images/legacy/banh-dau-xanh-hop-tre-cao-cap-rong-vang-hoang-gia.jpg'
   - name: 'Giỏ quà Long phụng liên hoa'
@@ -106,4 +105,4 @@ products:
 
 Bộ sưu tập **Tết Rồng Vàng Hoàng Gia** lấy cảm hứng từ những biểu tượng phú quý của Á Đông: chĩnh vàng, thỏi vàng, đồng tiền, hồ lô, hoa sen, cá chép — mỗi hộp quà là một lời chúc lộc vàng đầu năm.
 
-Bên trong vẫn là bánh đậu xanh **OCOP 5 sao Quốc gia**, sản xuất theo công thức bí truyền của nghệ nhân Hải Dương, được đóng gói trong các thiết kế thủ công xứng tầm để biếu tặng dịp Tết Nguyên đán, lễ hội và các sự kiện truyền thống.
+Các mẫu hộp và giỏ quà hướng tới dịp Tết Nguyên đán, lễ hội và biếu tặng. Nội dung bộ quà, quy cách, chứng nhận và dịch vụ kèm theo cần được xác nhận trước khi đặt. Xem [các mốc công nhận OCOP theo từng sản phẩm](/banh-dau-tra-xanh-banh-dau-sau-rieng-rong-vang-hoang-gia-dat-ocop-5-sao-quoc-gia/) hoặc [tư vấn quà Tết doanh nghiệp](/gio-qua-tet-doanh-nghiep/).
