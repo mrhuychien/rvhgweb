@@ -21,6 +21,40 @@ for (const line of rules) {
   assert.equal(new URL(response.headers.get('location'), base).pathname,
     destination.replace(/:\w+/g, 'legacy-test-item'), `Redirect destination: ${pathname}`);
 }
+// Only these three historically verified /product aliases are restored.
+// Require one redirect to a production canonical; preview retains its noindex header.
+const verifiedProductAliases = [
+  ['/product/banh-dau-xanh-ca-chep-vang/', '/danh-muc-san-pham/banh-dau-xanh-tet/'],
+  ['/product/banh-dau-xanh-h24-vi-truyen-thong/', '/danh-muc-san-pham/banh-dau-xanh-truyen-thong/'],
+  ['/product/banh-dau-xanh-h24-vi-hat-sen/', '/danh-muc-san-pham/banh-dau-xanh-trai-cay-truyen-thong/'],
+];
+for (const [source, destination] of verifiedProductAliases) {
+  for (const variant of [source, source.slice(0, -1)]) {
+    const redirect = await responseFor(variant);
+    assert.equal(redirect.status, 308, variant);
+    assert.equal(new URL(redirect.headers.get('location'), base).pathname, destination, variant);
+    const target = await request(destination);
+    assert.equal(target.status, 200, destination);
+    const html = await target.text();
+    assert(html.includes(`<link rel="canonical" href="https://rongvanghoanggia.com${destination}"`), destination);
+    assert(!/<meta[^>]+name=["']robots["'][^>]+content=["'][^"']*noindex/i.test(html),
+      `Canonical destination must not opt out of indexing: ${destination}`);
+  }
+}
+const unmappedProductPaths = [
+  '/product/legacy-test-never-existed/',
+  '/product/banh-dau-xanh-h24-vi-hat-sen/typo/',
+  '/banh-dau-xanh-tra-xanh/',
+  '/phieu-kiem-nghiem/',
+  '/wp-content/uploads/2019/10/04-TU-CONG-BO-BANH-DAU-XANH-TRAI-CAY.pdf',
+  '/wp-content/uploads/2024/01/02.-Banh-dau-tra-xanh.pdf',
+];
+for (const pathname of unmappedProductPaths) {
+  const response = await responseFor(pathname);
+  assert.equal(response.status, 404, `Unverified legacy URL must remain 404: ${pathname}`);
+}
+console.log(`Verified product aliases: ${verifiedProductAliases.length * 2} single-hop 308 to canonical 200, ${unmappedProductPaths.length} negative 404 controls.`);
+
 const pages = ['/', '/gioi-thieu/', '/san-pham/', '/tin-tuc/', '/lien-he/', '/cong-bo/',
   '/danh-muc-san-pham/banh-dau-xanh-thuong-hang/', '/botdx-carot/', '/admin/',
   '/admin/config.yml', '/robots.txt', '/sitemap-index.xml', '/sitemap-0.xml', '/llms.txt', '/llms-full.txt'];

@@ -120,6 +120,12 @@
 /danh-muc-san-pham/banh-dau-xanh-qua-tang /danh-muc-san-pham/banh-dau-xanh-thuong-hang/ 308
 /shop/ /san-pham/ 308
 /shop /san-pham/ 308
+/product/banh-dau-xanh-ca-chep-vang/ /danh-muc-san-pham/banh-dau-xanh-tet/ 308
+/product/banh-dau-xanh-ca-chep-vang /danh-muc-san-pham/banh-dau-xanh-tet/ 308
+/product/banh-dau-xanh-h24-vi-truyen-thong/ /danh-muc-san-pham/banh-dau-xanh-truyen-thong/ 308
+/product/banh-dau-xanh-h24-vi-truyen-thong /danh-muc-san-pham/banh-dau-xanh-truyen-thong/ 308
+/product/banh-dau-xanh-h24-vi-hat-sen/ /danh-muc-san-pham/banh-dau-xanh-trai-cay-truyen-thong/ 308
+/product/banh-dau-xanh-h24-vi-hat-sen /danh-muc-san-pham/banh-dau-xanh-trai-cay-truyen-thong/ 308
 /san-pham/:slug/index.html /san-pham/:slug/ 308
 /san-pham/:slug/ /san-pham/ 308
 /san-pham/:slug /san-pham/ 308

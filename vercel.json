@@ -98,6 +98,10 @@
     { "source": "/danh-muc-san-pham/banh-dau-xanh-qua-tang/", "destination": "/danh-muc-san-pham/banh-dau-xanh-thuong-hang/", "permanent": true },
     { "source": "/shop/", "destination": "/san-pham/", "permanent": true },
 
+    { "source": "/product/banh-dau-xanh-ca-chep-vang/", "destination": "/danh-muc-san-pham/banh-dau-xanh-tet/", "permanent": true },
+    { "source": "/product/banh-dau-xanh-h24-vi-truyen-thong/", "destination": "/danh-muc-san-pham/banh-dau-xanh-truyen-thong/", "permanent": true },
+    { "source": "/product/banh-dau-xanh-h24-vi-hat-sen/", "destination": "/danh-muc-san-pham/banh-dau-xanh-trai-cay-truyen-thong/", "permanent": true },
+
     { "source": "/san-pham/:slug/index.html", "destination": "/san-pham/:slug/", "permanent": true },
     { "source": "/san-pham/:slug/", "destination": "/san-pham/", "permanent": true },
     { "source": "/og/product/:slug.png", "destination": "/og-default.png", "permanent": true }
