@@ -102,6 +102,21 @@
     { "source": "/product/banh-dau-xanh-h24-vi-truyen-thong/", "destination": "/danh-muc-san-pham/banh-dau-xanh-truyen-thong/", "permanent": true },
     { "source": "/product/banh-dau-xanh-h24-vi-hat-sen/", "destination": "/danh-muc-san-pham/banh-dau-xanh-trai-cay-truyen-thong/", "permanent": true },
 
+    { "source": "/shop-online-2/", "destination": "/san-pham/", "permanent": true },
+    { "source": "/shop-3/", "destination": "/san-pham/", "permanent": true },
+    { "source": "/banh-dau-xanh-tra-xanh/", "destination": "/danh-muc-san-pham/banh-dau-xanh-thuong-hang/", "permanent": true },
+
+    { "source": "/tag/banh-dau-xanh-o-ha-noi/", "destination": "/banh-dau-xanh-o-ha-noi/", "permanent": true },
+    { "source": "/tag/banh-dau-xanh-hai-duong-tai-tphcm/", "destination": "/banh-dau-xanh-hai-duong-tai-tphcm-dac-san-bac-ky-lam-nuc-long-sai-thanh/", "permanent": true },
+    { "source": "/tag/mua-banh-dau-xanh-o-sai-gon/", "destination": "/mua-banh-dau-xanh-o-sai-gon-nhanh-chong-so-huu-san-pham-chinh-goc-doc-dao/", "permanent": true },
+    { "source": "/category/dac-san-mien-bac/", "destination": "/banh-dau-xanh-hai-duong-dac-san-van-hoa-noi-tieng/", "permanent": true },
+
+    { "source": "/category/banh-dau-xanh/page/2/", "destination": "/category/banh-dau-xanh/", "permanent": true },
+    { "source": "/tag/lam-banh-dau-xanh-hai-duong/", "destination": "/lam-banh-dau-xanh-hai-duong-cong-thuc-bi-truyen-bat-mi-boi-nghe-nhan/", "permanent": true },
+    { "source": "/tag/gia-1-hop-banh-dau-xanh/", "destination": "/gia-1-hop-banh-dau-xanh-la-bao-nhieu-mua-o-dau-thi-uy-tin/", "permanent": true },
+    { "source": "/product-category/hot/", "destination": "/danh-muc-san-pham/hot/", "permanent": true },
+    { "source": "/profile-rong-vang-hoang-gia/", "destination": "/gioi-thieu/", "permanent": true },
+
     { "source": "/san-pham/:slug/index.html", "destination": "/san-pham/:slug/", "permanent": true },
     { "source": "/san-pham/:slug/", "destination": "/san-pham/", "permanent": true },
     { "source": "/og/product/:slug.png", "destination": "/og-default.png", "permanent": true }
