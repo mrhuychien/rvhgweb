@@ -1,0 +1,75 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { isPublished, postPath } from '../lib/posts';
+
+interface Props {
+  title: string;
+  description: string;
+  canonical: string;
+  groups: { title: string; paths: string[] }[];
+}
+const { title, description, canonical, groups } = Astro.props;
+const posts = await getCollection('posts', isPublished);
+const pages = await getCollection('pages', (page) => !page.data.standalone);
+const byPath = new Map([
+  ...posts.map((p) => [postPath(p), { title: p.data.title, description: p.data.description }] as const),
+  ...pages.map((p) => [p.data.route, { title: p.data.title, description: p.data.description }] as const),
+]);
+const listings = groups.map((group) => ({
+  title: group.title,
+  entries: group.paths.map((path) => {
+    const item = byPath.get(path);
+    if (!item) throw new Error(`Missing published archive article: ${path}`);
+    return { path, ...item };
+  }),
+}));
+---
+
+<BaseLayout title={title} description={description} canonical={canonical}>
+  <section class="rvhg-archive rvhg-container">
+    <header>
+      <p class="rvhg-eyebrow">Chủ đề bài viết</p>
+      <h1>{title}</h1>
+      <p class="rvhg-archive__description">{description}</p>
+      <a class="rvhg-btn rvhg-btn--ghost" href="/tin-tuc/">Xem tất cả tin tức</a>
+    </header>
+    {listings.map((group) => (
+      <section class="rvhg-archive__group">
+        <h2>{group.title}</h2>
+        <ul>
+          {group.entries.map((item) => (
+            <li><a href={item.path}>
+              <h3>{item.title}</h3>
+              <p>{item.description}</p>
+              <span>Đọc bài viết <span aria-hidden="true">›</span></span>
+            </a></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <nav aria-label="Nội dung liên quan" class="rvhg-archive__nav">
+      <a href="/san-pham/">Danh mục sản phẩm</a>
+      <a href="/diem-ban-rong-vang-hoang-gia/">Điểm bán</a>
+    </nav>
+  </section>
+</BaseLayout>
+
+<style>
+  .rvhg-archive { padding-block: clamp(2.5rem, 6vw, 6rem); }
+  .rvhg-archive header { text-align: center; max-width: 46rem; margin: 0 auto clamp(2rem, 4vw, 3.5rem); }
+  .rvhg-archive h1 { font-size: var(--text-headline); margin-top: 0.5rem; }
+  .rvhg-archive__description { color: var(--color-mute); margin: 1rem auto 1.5rem; max-width: 42rem; }
+  .rvhg-archive__group { max-width: 64rem; margin: 0 auto 2rem; }
+  .rvhg-archive__group h2 { font-size: clamp(1.3rem, 2.5vw, 1.75rem); margin-bottom: 1rem; }
+  .rvhg-archive__group ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .rvhg-archive__group li { min-width: 0; }
+  .rvhg-archive__group li a { display: flex; flex-direction: column; gap: 0.6rem; min-height: 44px; height: 100%; color: inherit; text-decoration: none; border: 1px solid var(--color-rule, #d9c9aa); border-radius: var(--radius-card, 0.75rem); padding: clamp(1rem, 3vw, 1.5rem); }
+  .rvhg-archive__group li a:hover h3, .rvhg-archive__group li a:focus-visible h3 { color: var(--color-link); }
+  .rvhg-archive__group h3 { font-size: clamp(1.07rem, 1.7vw, 1.3rem); line-height: 1.45; }
+  .rvhg-archive__group p { color: var(--color-mute); font-size: 0.95rem; }
+  .rvhg-archive__group li a > span { color: var(--color-link); text-decoration: underline; text-underline-offset: 0.18em; margin-top: auto; }
+  .rvhg-archive__nav { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+  .rvhg-archive__nav a { color: var(--color-link); text-decoration: underline; padding: 0.7rem; min-height: 44px; }
+  @media(max-width: 620px) { .rvhg-archive__group ul { grid-template-columns: 1fr; } }
+</style>

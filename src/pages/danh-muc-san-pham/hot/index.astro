@@ -1,0 +1,118 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+const groups = [
+  {
+    title: 'Bánh đậu xanh truyền thống',
+    href: '/danh-muc-san-pham/banh-dau-xanh-truyen-thong/',
+    names: ['Bánh đậu xanh H15', 'Bánh đậu xanh H24 truyền thống'],
+  },
+  {
+    title: 'Bánh đậu xanh hương vị trái cây',
+    href: '/danh-muc-san-pham/banh-dau-xanh-trai-cay-truyen-thong/',
+    names: ['Bánh đậu xanh hương vị cốm H24', 'Bánh đậu xanh hương vị dừa H24',
+      'Bánh đậu xanh hương vị khoai môn H24', 'Bánh đậu xanh hương vị sen H24'],
+  },
+  {
+    title: 'Bánh đậu xanh thượng hạng',
+    href: '/danh-muc-san-pham/banh-dau-xanh-thuong-hang/',
+    names: ['Bánh đậu xanh thượng hạng'],
+  },
+  {
+    title: 'Bột đậu và chè',
+    href: '/danh-muc-san-pham/bot-dau/',
+    names: ['Bột đậu xanh dinh dưỡng', 'Chè đậu đen cốt dừa'],
+  },
+];
+---
+
+<BaseLayout
+  title="Tra cứu danh mục sản phẩm trước đây"
+  description="Tìm lại các nhóm sản phẩm từng xuất hiện trong danh mục cũ và mở danh mục tương ứng hiện nay của Rồng Vàng Hoàng Gia."
+  canonical="/danh-muc-san-pham/hot/"
+>
+  <section class="rvhg-legacy-index rvhg-container">
+    <header>
+      <p class="rvhg-eyebrow">Danh mục tham khảo</p>
+      <h1>Tra cứu sản phẩm từ danh mục trước đây.</h1>
+      <p class="rvhg-legacy-index__lede">
+        Nếu bạn từng lưu đường dẫn danh mục cũ, hãy chọn nhóm sản phẩm tương ứng bên dưới để xem thông tin hiện có.
+        Tên gọi được dùng để hỗ trợ tra cứu lịch sử, không xác nhận quy cách hoặc tình trạng còn hàng.
+      </p>
+      <a class="rvhg-btn" href="/san-pham/">Xem toàn bộ danh mục hiện nay</a>
+    </header>
+    <div class="rvhg-legacy-index__grid">
+      {groups.map((group) => (
+        <section class="rvhg-legacy-index__card">
+          <h2>{group.title}</h2>
+          <ul>{group.names.map((name) => <li>{name}</li>)}</ul>
+          <a href={group.href}>Xem nhóm sản phẩm <span aria-hidden="true">›</span></a>
+        </section>
+      ))}
+    </div>
+    <p class="rvhg-legacy-index__note">Bạn cần tìm nơi mua? <a href="/diem-ban-rong-vang-hoang-gia/">Xem trang điểm bán.</a></p>
+  </section>
+</BaseLayout>
+
+<style>
+  .rvhg-legacy-index {
+    padding-block: clamp(2.5rem, 6vw, 6rem);
+  }
+  .rvhg-legacy-index header {
+    max-width: 46rem;
+    margin: 0 auto clamp(2rem, 4vw, 3.5rem);
+    text-align: center;
+  }
+  .rvhg-legacy-index h1 {
+    font-size: var(--text-headline);
+    margin-top: 0.5rem;
+  }
+  .rvhg-legacy-index__lede {
+    margin: 1rem auto 1.5rem;
+    color: var(--color-mute);
+    max-width: 42rem;
+  }
+  .rvhg-legacy-index__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    max-width: 60rem;
+    margin-inline: auto;
+  }
+  .rvhg-legacy-index__card {
+    border: 1px solid var(--color-rule, #d9c9aa);
+    border-radius: var(--radius-card, 0.75rem);
+    padding: clamp(1rem, 3vw, 2rem);
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+  .rvhg-legacy-index__card h2 {
+    font-size: clamp(1.2rem, 2vw, 1.6rem);
+  }
+  .rvhg-legacy-index__card ul {
+    margin: 0;
+    padding-inline-start: 1.2rem;
+    color: var(--color-mute);
+  }
+  .rvhg-legacy-index__card li + li { margin-top: 0.45rem; }
+  .rvhg-legacy-index__card a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 44px;
+    margin-top: auto;
+    color: var(--color-link);
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+  .rvhg-legacy-index__note {
+    text-align: center;
+    margin-top: 1.5rem;
+  }
+  .rvhg-legacy-index__note a { color: var(--color-link); text-decoration: underline; }
+  @media (max-width: 600px) {
+    .rvhg-legacy-index__grid { grid-template-columns: 1fr; }
+  }
+</style>
